@@ -1,0 +1,72 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "joju_users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isloggedIn_Chofer",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Chofer_Ubicacion",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "joju_users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "isLoggedIntruefalse",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Pasajero_LastActivity",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "joju_users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "IsSessionExpired_Chofer",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Chofer_LastActivity",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "joju_users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "Pasajero_IsLoggedIn",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Pasajero_Ubicacion",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "fcm_tokens",
+      "fieldPath": "fcm_token",
+      "indexes": [
+        {
+          "order": "ASCENDING",
+          "queryScope": "COLLECTION_GROUP"
+        }
+      ]
+    }
+  ]
+}
